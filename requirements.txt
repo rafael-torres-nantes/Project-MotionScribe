@@ -1,0 +1,8 @@
+faster-whisper
+yt-dlp
+python-dotenv
+Pillow
+# PyYAML: parsing do front-matter YAML de scene-plan.md/render-review.md
+# (gate humano, RF-05/RF-10) - nao e biblioteca de motion graphics, nao
+# contraria a decisao travada em design.md secao (a).
+PyYAML

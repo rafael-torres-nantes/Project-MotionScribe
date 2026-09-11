@@ -1,0 +1,36 @@
+# --- Dados que representam o uso de IA ---
+.claude/
+.superpowers/
+.gemini/
+CLAUDE.md
+GEMINI.md
+
+# --- Dado financeiro nunca e versionado ---
+*.xlsx
+*.xls
+*.csv
+
+# --- Arquivos temporarios ---
+tmp/
+output/
+
+# --- Saida do graphify - derivada, reconstruivel a qualquer momento ---
+graphify-out/
+.graphifyignore
+.graphify/
+
+# --- Ambiente Python ---
+.venv-motionscribe/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Segredos ---
+.env
+
+# --- Artefatos de smoke test local (audio sintetico, frames, MP4 de teste) ---
+smoketest/
+
+# --- Biblioteca de cenas: so o .gitkeep e versionado, MP4 salvo e artefato local ---
+scenes_library/*
+!scenes_library/.gitkeep
