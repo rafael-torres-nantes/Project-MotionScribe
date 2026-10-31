@@ -34,3 +34,4 @@ smoketest/
 # --- Biblioteca de cenas: so o .gitkeep e versionado, MP4 salvo e artefato local ---
 scenes_library/*
 !scenes_library/.gitkeep
+artifact/
